@@ -79,7 +79,8 @@ The tasks need access to the cluster. Put the settings of your computer in
   only on `127.0.0.1`. Users get access to them through the tailnet. Do not
   make them available on the internet. Their public parts go through the
   webapp (`/errors`, `/stats/`).
-- Pin chart versions and image versions. Renovate updates them.
+- Pin chart versions and image versions. Renovate updates them. Do not add
+  Dependabot or another update tool: two tools open the same updates twice.
 - Commit messages follow Conventional Commits. CI examines them. Use the app
   as the scope (`feat(monitoring): …`, `fix(infra): …`). Use `release:` for
   version changes.
