@@ -34,6 +34,14 @@
       "enabled": false
     },
     {
+      "description": "Our own images: CI commits their tags (# ci:image-tag); the registry is set apart, so Renovate would look them up on Docker Hub",
+      "matchPackageNames": [
+        "echophase/server",
+        "echophase/webapp"
+      ],
+      "enabled": false
+    },
+    {
       "description": "A new chart version is a release of EchoPhase: its own PR",
       "matchPackageNames": [
         "ghcr.io/echophase-project/charts/echophase"
