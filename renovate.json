@@ -5,15 +5,15 @@
     ":semanticCommits",
     ":semanticCommitTypeAll(build)",
     "group:allNonMajor",
-    "schedule:weekly",
     "helpers:pinGitHubActionDigests"
   ],
+  "schedule": ["on monday"],
   "timezone": "Europe/Moscow",
   "minimumReleaseAge": "3 days",
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": [
-      "before 6am on monday"
+      "on monday"
     ]
   },
   "packageRules": [
